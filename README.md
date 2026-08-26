@@ -110,25 +110,13 @@ Kubernetes metrics collected by Prometheus and visualized in Grafana dashboards 
 
 ---
 
-## Tech Stack
-
-Cloud: AWS (EKS Auto Mode, EC2, VPC, IAM, EBS, Load Balancer)
-Containers: Docker, GHCR, Docker Hub, Kubernetes, NGINX Ingress
-CI/CD: GitHub Actions, Argo CD
-IaC: Terraform, Checkov
-Security: Trivy, Hadolint, npm audit, NetworkPolicies
-Observability: Prometheus, Grafana
-Application: React 18, Node.js 20, Express, PostgreSQL 16
-
----
-
 ## Project Structure
 
 * `frontend/` — React (Vite) SPA served by Nginx
 * `backend/` — Node.js Express REST API
 * `k8s/inkwell.yaml` — Namespace, Secret, PVC, DB, Backend, Frontend, NetworkPolicies
 * `terraform/` — EKS Auto Mode cluster provisioning
-* `.github/workflows/ci-cd.yml` — DevSecOps CI/CD pipeline
+* `workflows/ci-cd.yml` — DevSecOps CI/CD pipeline
 * `docker-compose.yml` — Local containerized development
 * `deploy/` — EC2 bare-metal deployment scripts
 
