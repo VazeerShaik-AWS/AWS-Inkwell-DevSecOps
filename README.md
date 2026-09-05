@@ -1,4 +1,4 @@
-# InkWell — AWS EKS DevSecOps
+# InkWell — AWS EKS DevOps
 
 ![InkWell blog platform home page](Scrn%20Shts/inkwell-home-ec2-deployment.png)
 
